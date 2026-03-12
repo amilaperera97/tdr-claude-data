@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "theme": "dark",
+  "preferredModel": "claude-3-7-sonnet-20250219",
+  "allowedTools": [
+    "ReadFiles",
+    "ListDirectory",
+    "RunCommand"
+  ],
+  "agentConfig": {
+    "systemPromptAdditions": "You are a Principal Software Architect specialized in reviewing Technical Design Documents (TDRs). Focus intensely on scalability, fault-tolerance, and security. Always consult the past-learnings folder."
+  }
+}
